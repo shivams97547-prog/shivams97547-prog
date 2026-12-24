@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Shivam Kumar - Earth & Space Developer Portfolio Banner" />
+  <img src="assets/profile-banner.png" width="100%" alt="Earth and Space Horizon Banner" />
 
   <h1>Shivam Kumar</h1>
   <p><strong>B.Tech CSE (IoT) &nbsp;|&nbsp; Aspiring Software Developer</strong></p>
@@ -24,7 +24,7 @@
     <td width="50%" valign="top" align="center">
       <h3 align="left">GitHub Stats</h3>
       <img src="https://github-readme-stats.vercel.app/api?username=shivams97547-prog&show_icons=true&bg_color=071329&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&border_color=1e3a8a" width="100%" alt="GitHub Stats" />
-      <br /><br />
+      <br />
       <img src="https://streak-stats.demolab.com?user=shivams97547-prog&background=071329&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideNums=f8fafc&sideLabels=94a3b8&dates=64748b" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
