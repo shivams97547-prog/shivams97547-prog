@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,35:071329,70:0f2d5c,100:0284c7&height=205&section=header&text=Shivam%20Kumar&fontSize=46&fontColor=f8fafc&stroke=38bdf8&strokeWidth=1.5&fontAlignY=38&desc=CSE%20(IoT)%20Student%20%20%7C%20%20Aspiring%20Software%20Developer&descSize=15&descColor=7dd3fc&descAlignY=62&animation=fadeIn" width="100%" alt="Shivam Kumar - Space & Earth Horizon Banner" />
+  <img src="assets/profile-banner.png" width="100%" alt="Shivam Kumar - Earth & Space Developer Portfolio Banner" />
+
+  <h1>Shivam Kumar</h1>
+  <p><strong>B.Tech CSE (IoT) &nbsp;|&nbsp; Aspiring Software Developer</strong></p>
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Build+%E2%80%A2+Learn+%E2%80%A2+Innovate;Dream+Big%2C+Code+Better.;CSE+(IoT)+Student+%E2%80%A2+Techno+International+Newtown" alt="Build, Learn, Innovate" />
