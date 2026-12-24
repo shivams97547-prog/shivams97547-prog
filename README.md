@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/earth-banner.png" width="100%" alt="Earth and Space Horizon Banner" />
+  <img src="assets/earth-hero-banner.png" width="100%" alt="Earth and Space Horizon Banner" />
 
   <h1>Shivam Kumar</h1>
-  <p><strong>B.Tech CSE (IoT) &nbsp;|&nbsp; Aspiring Software Developer</strong></p>
+  <p><strong>B.Tech CSE (IoT) Student &nbsp;|&nbsp; Aspiring Software Developer</strong></p>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Build+%E2%80%A2+Learn+%E2%80%A2+Innovate;Dream+Big%2C+Code+Better.;CSE+(IoT)+Student+%E2%80%A2+Techno+International+Newtown" alt="Build, Learn, Innovate" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Build+%E2%80%A2+Learn+%E2%80%A2+Innovate;Dream+Big%2C+Code+Better.;CSE+(IoT)+Student+%E2%80%A2+Techno+International+Newtown" alt="Animated Introduction" />
   </a>
 </div>
 
@@ -14,15 +14,15 @@
     <td width="50%" valign="top">
       <h3>About Me</h3>
       <p>
-        I'm a B.Tech student at <strong>Techno International Newtown, Kolkata</strong>. Passionate about Software Development, Web Technologies, and the Internet of Things. I love turning ideas into impactful projects that solve real-world problems.
+        I am a B.Tech Computer Science &amp; Engineering (IoT) student at <strong>Techno International Newtown, Kolkata</strong>, focused on Software Development, Web Technologies, and the Internet of Things. I enjoy building practical applications that address real-world challenges.
       </p>
       <h3>Tech Stack</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=cpp,python,java,html,css,js,git,github,vscode,react&perline=5&theme=dark" height="68" alt="Tech Stack: C++, Python, Java, HTML5, CSS3, JavaScript, Git, GitHub, VS Code, React" />
+        <img src="https://skillicons.dev/icons?i=cpp,html,css,js,git,github,vscode,vercel&perline=8&theme=dark" height="38" alt="Tech Stack: C++, HTML5, CSS3, JavaScript, Git, GitHub, VS Code, Vercel" />
       </p>
     </td>
     <td width="50%" valign="top" align="center">
-      <h3 align="left">GitHub Stats</h3>
+      <h3 align="left">GitHub Statistics</h3>
       <img src="https://github-readme-stats.vercel.app/api?username=shivams97547-prog&show_icons=true&bg_color=071329&title_color=38bdf8&icon_color=38bdf8&text_color=cbd5e1&border_color=1e3a8a" width="100%" alt="GitHub Stats" />
       <br />
       <img src="https://streak-stats.demolab.com?user=shivams97547-prog&background=071329&border=1e3a8a&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideNums=f8fafc&sideLabels=94a3b8&dates=64748b" width="100%" alt="GitHub Streak" />
@@ -30,8 +30,10 @@
   </tr>
 </table>
 
+<h3>Contribution Activity</h3>
+
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivams97547-prog&theme=tokyonight" width="100%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/38bdf8/shivams97547-prog" width="100%" alt="GitHub Contribution Activity Graph" />
 </div>
 
 <h3>Featured Projects</h3>
@@ -45,7 +47,7 @@
       <p align="left">
         <strong>AIRWISE</strong><br />
         <sub>Understand Pollution. Discover Cleaner Choices.</sub><br />
-        <a href="https://github.com/shivams97547-prog/AIRWISE"><strong>&rarr; View Project</strong></a>
+        <a href="https://github.com/shivams97547-prog/AIRWISE">Repository</a> &nbsp;&middot;&nbsp; <a href="https://airwise-c2qj.vercel.app">Live Demo</a>
       </p>
     </td>
     <td width="33.3%" valign="top" align="center">
@@ -55,7 +57,7 @@
       <p align="left">
         <strong>SCAMSHIELD AI</strong><br />
         <sub>Detect &amp; Prevent Digital Scams.</sub><br />
-        <a href="https://github.com/shivams97547-prog/SCAMSHIELD-AI"><strong>&rarr; View Project</strong></a>
+        <a href="https://github.com/shivams97547-prog/SCAMSHIELD-AI">Repository</a> &nbsp;&middot;&nbsp; <a href="https://scamshield-ai-wine-three.vercel.app">Live Demo</a>
       </p>
     </td>
     <td width="33.3%" valign="top" align="center">
@@ -65,7 +67,7 @@
       <p align="left">
         <strong>AccessAble</strong><br />
         <sub>Real-World Accessibility Information.</sub><br />
-        <a href="https://github.com/shivams97547-prog/AccessAble"><strong>&rarr; View Project</strong></a>
+        <a href="https://github.com/shivams97547-prog/AccessAble">Repository</a> &nbsp;&middot;&nbsp; <a href="https://accessable-nine.vercel.app">Live Demo</a>
       </p>
     </td>
   </tr>
@@ -73,25 +75,25 @@
 
 <table width="100%">
   <tr>
-    <td width="55%" valign="top">
+    <td width="60%" valign="top">
       <h3>Currently Learning</h3>
       <ul>
-        <li><strong>Full Stack Development</strong> — Building end-to-end web apps</li>
         <li><strong>DSA &amp; Problem Solving</strong> — Practicing algorithms in C++</li>
-        <li><strong>System Design</strong> — Learning scalable architecture patterns</li>
+        <li><strong>Backend &amp; Full Stack Development</strong> — Expanding beyond frontend web apps</li>
+        <li><strong>IoT &amp; Embedded Systems</strong> — Applying CSE (IoT) fundamentals</li>
       </ul>
     </td>
-    <td width="45%" valign="top">
-      <h3>Quick Links</h3>
+    <td width="40%" valign="top">
+      <h3>Connect</h3>
       <p>
         <a href="https://www.linkedin.com/in/shivam-kumar-9ab9a2241/">
-          <img src="https://img.shields.io/badge/LinkedIn_Profile-071329?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn Profile" />
+          <img src="https://img.shields.io/badge/LinkedIn-071329?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
         </a><br />
         <a href="https://github.com/shivams97547-prog">
-          <img src="https://img.shields.io/badge/GitHub_Profile-071329?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub Profile" />
+          <img src="https://img.shields.io/badge/GitHub-071329?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" />
         </a><br />
         <a href="mailto:shivams97547@gmail.com">
-          <img src="https://img.shields.io/badge/Email_Me-071329?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email Me" />
+          <img src="https://img.shields.io/badge/Email-071329?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email" />
         </a>
       </p>
     </td>
@@ -99,16 +101,8 @@
 </table>
 
 <div align="center">
-  <h3>More About Me</h3>
   <p>
-    <img src="https://img.shields.io/badge/Web_Development-071329?style=flat-square&logoColor=38bdf8" alt="Web Development" />
-    <img src="https://img.shields.io/badge/IoT_%26_Embedded-071329?style=flat-square&logoColor=38bdf8" alt="IoT & Embedded" />
-    <img src="https://img.shields.io/badge/Open_Source-071329?style=flat-square&logoColor=38bdf8" alt="Open Source" />
-    <img src="https://img.shields.io/badge/Problem_Solving-071329?style=flat-square&logoColor=38bdf8" alt="Problem Solving" />
-    <img src="https://img.shields.io/badge/Tech_Enthusiast-071329?style=flat-square&logoColor=38bdf8" alt="Tech Enthusiast" />
+    <em>"Building a more accessible, safer, and smarter digital world."</em>
   </p>
-  <p>
-    <em>"Let's build a more accessible, safer and smarter digital world."</em> &nbsp;&middot;&nbsp; <strong>Keep Coding!</strong>
-  </p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:071329,70:0f2d5c,100:0284c7&height=85&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:071329,70:0f2d5c,100:0284c7&height=80&section=footer" width="100%" alt="Footer Wave" />
 </div>
