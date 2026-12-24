@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Earth and Space Horizon Banner" />
+  <img src="assets/earth-banner.png" width="100%" alt="Earth and Space Horizon Banner" />
 
   <h1>Shivam Kumar</h1>
   <p><strong>B.Tech CSE (IoT) &nbsp;|&nbsp; Aspiring Software Developer</strong></p>
