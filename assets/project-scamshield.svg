@@ -1,0 +1,23 @@
+<svg width="300" height="150" viewBox="0 0 300 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="scambg" x1="0" y1="0" x2="300" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14183d"/>
+      <stop offset="100%" stop-color="#050817"/>
+    </linearGradient>
+    <linearGradient id="scamborder" x1="0" y1="0" x2="300" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="298" height="148" rx="14" fill="url(#scambg)" stroke="url(#scamborder)" stroke-width="1.5"/>
+  <circle cx="44" cy="48" r="22" fill="#1e245c" stroke="#818cf8" stroke-width="1.4"/>
+  <path d="M44 33L55 37.5V46.5C55 53.5 50.2 59.8 44 62C37.8 59.8 33 53.5 33 46.5V37.5L44 33Z" fill="#818cf8" fill-opacity="0.2" stroke="#818cf8" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M40 47.5L42.8 50.5L48.5 44.5" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="45" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">SCAMSHIELD AI</text>
+  <text x="80" y="64" fill="#818cf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">AI SAFETY &amp; DETECTION</text>
+  <text x="22" y="96" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+    <tspan x="22" dy="0">Detect &amp; Prevent</tspan>
+    <tspan x="22" dy="19">Digital Scams.</tspan>
+  </text>
+  <text x="22" y="136" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">View Repository &#8594;</text>
+</svg>

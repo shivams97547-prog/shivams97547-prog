@@ -1,0 +1,23 @@
+<svg width="300" height="150" viewBox="0 0 300 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="accbg" x1="0" y1="0" x2="300" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2247"/>
+      <stop offset="100%" stop-color="#040b18"/>
+    </linearGradient>
+    <linearGradient id="accborder" x1="0" y1="0" x2="300" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="298" height="148" rx="14" fill="url(#accbg)" stroke="url(#accborder)" stroke-width="1.5"/>
+  <circle cx="44" cy="48" r="22" fill="#0f2f5f" stroke="#38bdf8" stroke-width="1.4"/>
+  <circle cx="44" cy="39" r="3.5" fill="#38bdf8"/>
+  <path d="M35 45H53M44 45V53M44 53L39 60M44 53L49 60" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="80" y="45" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">AccessAble</text>
+  <text x="80" y="64" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">INCLUSIVE ACCESSIBILITY</text>
+  <text x="22" y="96" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+    <tspan x="22" dy="0">Real-World Accessibility</tspan>
+    <tspan x="22" dy="19">Information.</tspan>
+  </text>
+  <text x="22" y="136" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">View Repository &#8594;</text>
+</svg>

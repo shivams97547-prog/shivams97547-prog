@@ -1,0 +1,32 @@
+<svg width="280" height="170" viewBox="0 0 280 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="280" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#040b18"/>
+    </linearGradient>
+    <linearGradient id="lborder" x1="0" y1="0" x2="280" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="278" height="168" rx="14" fill="url(#lbg)" stroke="url(#lborder)" stroke-width="1.5"/>
+  <circle cx="26" cy="26" r="9" fill="#0f294a" stroke="#38bdf8" stroke-width="1"/>
+  <circle cx="26" cy="26" r="3" fill="#38bdf8"/>
+  <text x="44" y="31" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">Currently Learning</text>
+  <line x1="16" y1="45" x2="264" y2="45" stroke="#1e3a8a" stroke-opacity="0.5" stroke-width="1"/>
+
+  <circle cx="26" cy="68" r="7" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <path d="M23 68L25.2 70.2L29.5 65.8" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="67" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600">DSA &amp; Problem Solving</text>
+  <text x="42" y="81" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Practicing algorithms in C++</text>
+
+  <circle cx="26" cy="105" r="7" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <path d="M23 105L25.2 107.2L29.5 102.8" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="104" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600">Backend &amp; Full Stack</text>
+  <text x="42" y="118" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Beyond frontend web apps</text>
+
+  <circle cx="26" cy="142" r="7" fill="#064e3b" stroke="#34d399" stroke-width="1.2"/>
+  <path d="M23 142L25.2 144.2L29.5 139.8" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="141" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600">IoT &amp; Embedded Systems</text>
+  <text x="42" y="155" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Applying CSE (IoT) fundamentals</text>
+</svg>

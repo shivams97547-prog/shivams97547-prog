@@ -1,0 +1,26 @@
+<svg width="460" height="175" viewBox="0 0 460 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a192f"/>
+      <stop offset="100%" stop-color="#040b18"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="460" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#1d4ed8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="458" height="173" rx="14" fill="url(#bg)" stroke="url(#borderGlow)" stroke-width="1.5"/>
+  <circle cx="32" cy="30" r="12" fill="#0f294a" stroke="#38bdf8" stroke-width="1"/>
+  <circle cx="32" cy="27" r="3.5" fill="#38bdf8"/>
+  <path d="M25.5 36.5C26.5 33.5 29 32.5 32 32.5C35 32.5 37.5 33.5 38.5 36.5" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="54" y="35" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">About Me</text>
+  <line x1="20" y1="50" x2="440" y2="50" stroke="#1e3a8a" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="20" y="75" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13">
+    <tspan x="20" dy="0">I'm a B.Tech CSE (IoT) student at </tspan>
+    <tspan fill="#38bdf8" font-weight="600">Techno International Newtown,</tspan>
+    <tspan x="20" dy="22" fill="#38bdf8" font-weight="600">Kolkata</tspan><tspan fill="#cbd5e1">, focused on Software Development, Web Technologies,</tspan>
+    <tspan x="20" dy="22">and the Internet of Things. I enjoy building practical applications</tspan>
+    <tspan x="20" dy="22">that address real-world challenges.</tspan>
+  </text>
+</svg>

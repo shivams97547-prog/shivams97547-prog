@@ -1,0 +1,18 @@
+<svg width="280" height="120" viewBox="0 0 280 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qbg" x1="0" y1="0" x2="280" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a1f3d"/>
+      <stop offset="100%" stop-color="#050d1d"/>
+    </linearGradient>
+    <linearGradient id="qborder" x1="0" y1="0" x2="280" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="278" height="118" rx="14" fill="url(#qbg)" stroke="url(#qborder)" stroke-width="1.5"/>
+  <path d="M140 18C140 18 134 25 134 30C134 33.3 136.7 36 140 36C143.3 36 146 33.3 146 30C146 25 140 18 140 18Z" fill="#38bdf8" fill-opacity="0.2" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="140" y="60" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-style="italic">
+    <tspan x="140" dy="0">"Building a more accessible,</tspan>
+    <tspan x="140" dy="20">safer, and smarter digital world."</tspan>
+  </text>
+</svg>
